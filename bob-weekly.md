@@ -5,41 +5,63 @@ Activity for the last 7 days:
 ## Summary
 
 - 💻 0 commits
-- 🔀 15 pull requests
-- 📦 4 active repositories
+- 🔀 20 pull requests
+- 📦 9 active repositories
 
 ### PR Breakdown by Type
 
-- ✨ Feat: 3
-- 🐛 Fix: 10
-- 🧪 Test: 2
+- ✨ Feat: 4
+- 🐛 Fix: 9
+- 📝 Docs: 1
+- 🧪 Test: 1
+- 📦 Other: 5
 
 ## Activity by Repository
 
-### gptme
-
-- 🔄 feat(tauri): write crash-log.jsonl on unexpected sidecar exit
-- 🔄 fix(codeblock): non-exec-lang block followed by later block now yields all blocks
-- ✅ fix(complete): tell the model when a reply's fences all failed to parse
-- 🔄 feat(config): add --check-config / --fix CLI to detect and repair startup corruption
-- 🔄 test(config): pin inline-array and empty-array provider roundtrip contract
-- ✅ test(config): add provider config write→load roundtrip tests
-- 🔄 fix(mcp): redact URL credentials in conversational list/info
-- 🔄 fix(config): auto-repair providers = [...] inline-table corruption at load
-- 🔄 fix(auth): validate malformed cached gptme.ai token instead of crashing
-- 🔄 fix(config): normalize provider arrays before appending tables
-- ❌ fix(auth): treat a malformed cached gptme.ai login as logged out
-- ❌ fix(mcp): redact URL credentials in conversational diagnostics
-
 ### gptme-contrib
 
-- 🔄 feat(gptodo): export blocker/coordination fields in task_to_dict JSON
+- 🔄 fix(gptme-redact): judge inline-code-wrapped secret_assignment values by their content
+- ✅ fix(gptme-redact): stop secret_assignment false-blocking prose in outbound guard
+- ✅ fix(hooks): share the prompt window across linked worktrees of one repo
+- 🔄 fix(twitter): emoji bullets instead of em dashes in release announcements
+- ✅ test(hooks): keep match-lessons test receipts out of the real /tmp
+- ✅ feat(hooks): match prompt-time lessons on novel prompt lines only (#2170)
+- ✅ fix(gptodo): read a skipped item's continuation lines for its decline or follow-up
 
-### aw-client
+### gptme
 
-- 🔄 fix(tests): declare timezone data for parent Windows builds
+- ✅ fix(skills): quote YAML scalars written by skills init
+- ✅ fix(tui): place Work indicator below prompt input, above statusline
+- ✅ fix(tui): keep status, unread and agent id visible in narrow Work overview rows
+- ✅ fix(llm): mark Claude Sonnet 4.5 and retired Claude 4 models as deprecated
 
-### uniswap-python
+### aw-webui
 
-- ✅ fix(async): port price-floor and odd-tick TVL fixes to async clients
+- 🔄 feat(annotations): add a notes/tags view for time-ranged annotations
+- 🔄 feat(notifications): show aw-notify liveness from its heartbeat bucket
+
+### aw-tauri
+
+- ✅ feat(downloads): confirm saved exports with their destination
+- ✅ build(deps): bump tauri to 2.12.5 for wry 0.57.1 download state
+
+### aw-core
+
+- ✅ perf(transform): copy events one level deep in filter_period_intersect
+
+### docs
+
+- ✅ docs(watchers): list aw-watcher-agent (AI coding assistant sessions)
+
+### aw-notify-rs
+
+- ✅ build(windows): embed PE version resource in aw-notify.exe
+
+### aw-server-rust
+
+- ✅ build(windows): embed PE version resource in aw-server and aw-sync
+
+### activitywatch
+
+- ✅ build(windows): export AW_VERSION to the Rust builds
 

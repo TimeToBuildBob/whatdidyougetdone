@@ -5,23 +5,18 @@ Activity for the last 7 days:
 ## Summary
 
 - 💻 0 commits
-- 🔀 4 pull requests
-- 📦 2 active repositories
+- 🔀 2 pull requests
+- 📦 1 active repositories
 
 ### PR Breakdown by Type
 
-- ✨ Feat: 3
-- 📝 Docs: 1
+- ✨ Feat: 1
+- 📦 Other: 1
 
 ## Activity by Repository
 
 ### gptme
 
-- ✅ feat(memory): opt-in per-session dedup for memory match (--dedup-session)
-- ✅ feat(lessons): auto-include keyworded memories alongside lessons
-- ✅ docs(memory): reconcile lessons vs keyworded memories; keyword hygiene; hook dedup caveat
-
-### dotfiles
-
-- ✅ feat(tmux): show OSC 7501 agent lifecycle badges
+- ✅ feat(tui): view and guide child agents in the main conversation area
+- ✅ build(deps): bump the python-minor-patch group across 1 directory with 22 updates
 
