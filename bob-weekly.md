@@ -5,35 +5,52 @@ Activity for the last 7 days:
 ## Summary
 
 - 💻 0 commits
-- 🔀 9 pull requests
+- 🔀 25 pull requests
 - 📦 4 active repositories
 
 ### PR Breakdown by Type
 
-- ✨ Feat: 3
-- 🐛 Fix: 5
-- 🧪 Test: 1
+- ✨ Feat: 5
+- 🐛 Fix: 18
+- 📝 Docs: 1
+- 🔧 Chore: 1
 
 ## Activity by Repository
 
-### docs
+### gptme-contrib
 
-- 🔄 feat(seo): emit WebSite JSON-LD on the docs landing page
+- ✅ feat(sessions): infer dispatch_cause.bound_item upstream
+- ✅ fix(review): classify Claude subscription weekly/session limit as quota-limited
+- ✅ refactor(review): move the per-PR review pipeline into gptme_review.writer (writer-port 3c)
+- 🔄 fix(self-merge): denylist generic review.py basename (contrib#2344 disposition)
+- ✅ fix(subscription): age stale-cache countdowns; unknown elapsed windows
+- ✅ fix(subscription): classify mid-probe re-auth to another account as untested
+- 🔄 fix(gptme-redact): stop minified arrows matching the shell-word assignment
+- ✅ fix(vitals): format non-finite percentages as missing
+- ✅ feat(gptodo): gate watch blocks until a task's wait condition resolves
+- ✅ feat(sessions): class-based non-worthwhile share in `runs`
+- ✅ fix(subscription,usage): fail a probe whose slot changed; reach the fable family row
 
 ### gptme
 
-- 🔄 fix(hooks): resolve tool_target_instructions paths in the session workspace (#5059)
-- ✅ test(server): hostile-host-cwd HTTP lifecycle isolation test (#5059)
-- 🔄 feat(tools): route choice and form through elicit() so TUI and server can answer them
-- ✅ feat(tui): answer elicit requests in a docked dialog
-- 🔄 fix(python): redact credentials before capping and spilling cell output
+- 🔄 feat(hooks): expose turn.blocked as a script hook event
+- ✅ fix(logmanager): /undo removes one message, path-like ids can't delete, listing survives a concurrent delete
+- ✅ feat(hooks): add TURN_BLOCKED observation event for attention notifications
+- ✅ fix(hooks): refuse rag_index of secret paths in enforce mode
+- ✅ fix(server): an A2A request no longer keeps the previous turn's unanswered approvals
+- ✅ fix(release): require the judged nightly to be under 48h old
+- 🔄 fix(hooks): make TURN_BLOCKED emission non-blocking and observation-only
+- ✅ fix: keep compaction recovery for timestamp-less transcript rows
+- ✅ fix(release): credit contributors whose commit email is not public
+- ✅ fix(webui): serialize default-model saves across consumers
+- ✅ fix(webui): re-sync log after stream reconnect; drop script URLs in markdown
+- ✅ fix(server): cap conversation metadata description and tag sizes
 
-### gptme-contrib
+### aw-server-rust
 
-- 🔄 fix(activity-gate): ignore a CANCELLED check-run superseded by the same workflow
-- 🔄 fix(twitter): move already-scored auto() drafts to review/
+- ✅ fix(datastore): enforce foreign keys with system SQLite
 
-### aw-server
+### gptme-agent-template
 
-- 🔄 fix(query): validate timeperiod structure and order
+- ✅ docs(changelog): add the agent-facing template changelog and PR checkbox
 
