@@ -5,37 +5,65 @@ Activity for the last 7 days:
 ## Summary
 
 - 💻 0 commits
-- 🔀 7 pull requests
-- 📦 5 active repositories
+- 🔀 25 pull requests
+- 📦 8 active repositories
 
 ### PR Breakdown by Type
 
-- ✨ Feat: 3
-- 🐛 Fix: 1
-- 🔧 Chore: 1
-- 📦 Other: 2
+- ✨ Feat: 7
+- 🐛 Fix: 7
+- 📝 Docs: 4
+- 🧪 Test: 3
+- 📦 Other: 4
 
 ## Activity by Repository
 
+### gptme-agent-template
+
+- ✅ test(onboarding): verify prompt injection and login failure in a generated workspace
+
 ### gptme-contrib
 
-- ✅ feat(skills): agent-consortium, multi-harness review with cross-critique and synthesis
-
-### dotfiles
-
-- ✅ feat(tmux): save which agent session runs in each pane; tmux-resume-agents
+- ✅ feat(runloops): distinguish pre-work login expiry from quota and interrupted work
 
 ### uniswap-python
 
-- ✅ feat(cli): support --version 4 and add --fee to price
-- 🔄 chore: enforce LF line endings and run pre-commit in CI (after D3)
+- ✅ feat(router): batch quotes, compare output after gas and benchmark against Uniswap
+- ✅ feat(cli): use unipy for both terminal and agent workflows
+- ✅ docs: group navigation by topic and put Python guides before agent setup
+
+### gptme
+
+- ✅ fix(subagent): decline unattended ACP permission requests
+- ✅ fix(subagent): return ACP replies on launch and continuation
+- ✅ ci: skip jobs a change can't affect; run the ones it can
+- ✅ feat(site): show how gptme grew alongside contributor stats
+- 🔄 feat(prompts): ask for a longer outer fence around nested code blocks
+- ✅ fix(tui): avoid fork/vfork Popen paths that emit libmalloc warnings on macOS
+- ✅ docs: site header mark, terminal-card code blocks, accent callouts
+- ✅ docs: take colors and fonts from the gptme.org design tokens
+- ✅ fix(webui): recognize native calls to every core tool
+- ✅ fix(webui): keep streamed code blocks with nested fences intact
+- ✅ ci(test): don't run the test suite for docs theme assets
+- ✅ docs: use the gptme.org palette instead of pydata's teal/violet/magenta
+- ✅ feat(site): cookieless Cloudflare Web Analytics on gptme.org and docs
+- ✅ test(webui): verify a single approved write through skip, stop and reload
+- ✅ feat(tui): drive gptme and other agents over ACP with --acp
+- ❌ fix(context): five mechanical defects from the #5175 bug hunt
+
+### dotfiles
+
+- ✅ fix(vtabs): reset the scroll region on every frame
 
 ### activitywatch
 
-- ✅ build(deps): bump aw-qt to fb31ea3 for v0.14.4b3
-- ❌ build(deps): bump aw-qt from `c31456c` to `3540365`
+- ✅ test(e2e): check the packaged Activity totals and export across restart
 
-### aw-server-rust
+### aw-webui
 
-- ❌ fix(server)!: require ?force=1 to delete a bucket outside testing mode
+- ✅ Keep Activity tabs still during refresh and mute the dark-mode progress track
+
+### aw-android
+
+- ✅ Run both WebWatcher tests in real Chrome on API 36
 
